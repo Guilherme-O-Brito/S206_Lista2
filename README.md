@@ -2,11 +2,11 @@
 
 Projeto de testes automatizados de API REST utilizando Postman e Newman.
 
-## 📋 Sobre o Projeto
+## Sobre o Projeto
 
 Este projeto contém uma coleção de testes automatizados para validar operações CRUD (Create, Read, Update, Delete) na API JSONPlaceholder. Os testes cobrem diferentes cenários, incluindo casos de sucesso e falha.
 
-## 🧪 Testes Implementados
+## Testes Implementados
 
 ### GET - Operações de Leitura
 - **Localiza Post**: Testa a busca de um post específico (ID 1)
@@ -33,7 +33,7 @@ Este projeto contém uma coleção de testes automatizados para validar operaç�
 - **Deletando Post**: Testa a exclusão de um post
   - Valida status code 200 para exclusão bem-sucedida
 
-## 🚀 Como Executar os Testes
+## Como Executar os Testes
 
 ### Opção 1: Usando Postman (Interface Gráfica)
 
@@ -66,7 +66,7 @@ newman run .\S206-Lista.postman_collection.json -r htmlextra
 
 
 ---
-**Perguntas:**
+**Exercicio 2: Perguntas:**
 
 _1. Quantas suítes de testes você desenvolveu?_
 
